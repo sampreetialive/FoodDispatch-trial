@@ -1,5 +1,5 @@
 /* Add your restricted Google Maps key in your private local copy only. */
-window.FD_MAPS_API_KEY = "AIzaSyDnXChpaGFfSHWRwcKigh2Rd3qb33KaavE";
+window.FD_MAPS_API_KEY = "apikeyhere";
 
 /* Customer page only: if Google routing never answers (key not allowed for this site), use the free OSRM service after 4 s. */
 window.addEventListener('load',function(){
